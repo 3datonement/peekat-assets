@@ -1,0 +1,402 @@
+{
+ "version": 1,
+ "baseUrl": "https://3datonement.github.io/peekat-assets/",
+ "bundledChapter": 1,
+ "imageWidth": 1080,
+ "imageHeight": 1920,
+ "format": "jpg-q82",
+ "totalHostedBytes": 25632472,
+ "totalAppBytes": 36700160,
+ "chapters": [
+  {
+   "chapter": 2,
+   "bytes": 4746046,
+   "scenes": [
+    {
+     "id": 9,
+     "file": "scenes/s09.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s09.jpg",
+     "bytes": 634784,
+     "sha256": "cc9e8d1f0699cc00a228c726507ec10ad6ec259961a97fe6b25b857ab3e4fb32",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 10,
+     "file": "scenes/s10.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s10.jpg",
+     "bytes": 613562,
+     "sha256": "c0b2d27c2b06a13997f78e863582ad339ffd2d58a8714c34c8c3f3320b827fa5",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 11,
+     "file": "scenes/s11.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s11.jpg",
+     "bytes": 615271,
+     "sha256": "44b5b96f62ba075ec51890e4c4b05ec615433aeae31c8108e5b4346c717ac2df",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 12,
+     "file": "scenes/s12.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s12.jpg",
+     "bytes": 629283,
+     "sha256": "307f46fa76ce36f83590ea52131e68789e3c407a27d4437e3fcaf143a8c293ec",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 13,
+     "file": "scenes/s13.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s13.jpg",
+     "bytes": 514227,
+     "sha256": "6600a4a9fb77538a651ae791ed7adfe0bd22c7a2d4d57ffca42c36e78cf6bf2a",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 14,
+     "file": "scenes/s14.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s14.jpg",
+     "bytes": 619230,
+     "sha256": "3f545f4e2fc166144e0eabcf1dd63f744b9bc81c1f03f0b2456584a499fb227e",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 15,
+     "file": "scenes/s15.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s15.jpg",
+     "bytes": 602026,
+     "sha256": "53ffc5c49eeabffe3213d7270ebaffddf6928aab82ff0b7429d9f98f484b4038",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 16,
+     "file": "scenes/s16.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s16.jpg",
+     "bytes": 517663,
+     "sha256": "5b443bd4ed53709c07b881a42e73248f83cfdd72d49b14df1562cbee05addbbc",
+     "width": 1080,
+     "height": 1920
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "bytes": 5205550,
+   "scenes": [
+    {
+     "id": 17,
+     "file": "scenes/s17.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s17.jpg",
+     "bytes": 656012,
+     "sha256": "5b7c12a2e71f105ab67736ebd94d3289d9f1dd1be494a5818317f64c5884a9e4",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 18,
+     "file": "scenes/s18.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s18.jpg",
+     "bytes": 733998,
+     "sha256": "2ebbde9f1de74b6ae2397fdb2f87b0840894f478a4a74f516df737130b56c407",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 19,
+     "file": "scenes/s19.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s19.jpg",
+     "bytes": 597205,
+     "sha256": "919d562589371acc3890d7c964402249c66b56bb96f641f71eae8bf8f93d709c",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 20,
+     "file": "scenes/s20.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s20.jpg",
+     "bytes": 502566,
+     "sha256": "2e31540db328e6a754118be404329e57d01fef4882725ab0084881709ad36206",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 21,
+     "file": "scenes/s21.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s21.jpg",
+     "bytes": 713719,
+     "sha256": "355708015a853c941d5fcdb578ecfbae1a79ad538dff6b5865380aa35f9f0386",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 22,
+     "file": "scenes/s22.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s22.jpg",
+     "bytes": 700737,
+     "sha256": "248dc183815935ab799ee1b6a1758e4df1eb61481bb3fc56f51e6713e5f3c092",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 23,
+     "file": "scenes/s23.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s23.jpg",
+     "bytes": 653892,
+     "sha256": "5134cf608aff89beb43f7aa25671314a5ced364faffbd9df5b510a5fa07165f9",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 24,
+     "file": "scenes/s24.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s24.jpg",
+     "bytes": 647421,
+     "sha256": "af4a3de65eaf0b39d3d281eaaf6e9b13d8318df2f53634f54d5740bb2d51ba63",
+     "width": 1080,
+     "height": 1920
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "bytes": 5104588,
+   "scenes": [
+    {
+     "id": 25,
+     "file": "scenes/s25.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s25.jpg",
+     "bytes": 628191,
+     "sha256": "4b6cd8c0cd2787660ff3dd46ce051283bac7c356a98f251023b37186bcdeacb3",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 26,
+     "file": "scenes/s26.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s26.jpg",
+     "bytes": 679862,
+     "sha256": "cc12879101c87e146db22f8c87e5a948e4a06baa394cb048fcbe9faef9491f99",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 27,
+     "file": "scenes/s27.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s27.jpg",
+     "bytes": 596166,
+     "sha256": "18df4dd09a452865d35225b519e44ebdcb289a8a84b9b1d045d3f74b5e14d7c9",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 28,
+     "file": "scenes/s28.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s28.jpg",
+     "bytes": 640248,
+     "sha256": "42421286f89ceb4aba85279a36336c78887ea56a5266d684133a73044d293e7b",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 29,
+     "file": "scenes/s29.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s29.jpg",
+     "bytes": 547956,
+     "sha256": "f542204157df7dd29c3859c4ce7acf2a11556f23a6774f4921a57c349aaafeca",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 30,
+     "file": "scenes/s30.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s30.jpg",
+     "bytes": 635096,
+     "sha256": "5e07d4db6b3a23ef396c252666e962cc2fc9000efe5d2289444c0d613891cfda",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 31,
+     "file": "scenes/s31.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s31.jpg",
+     "bytes": 673256,
+     "sha256": "323016ec39041a0c8c433a3146beff8bad8ae7c6c4461a98a4a38cf64cb98895",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 32,
+     "file": "scenes/s32.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s32.jpg",
+     "bytes": 703813,
+     "sha256": "88c21f9b7ba6a4e9c3d6a2caa61e18fff477ee067c4c2528950a4b5bf23c4876",
+     "width": 1080,
+     "height": 1920
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "bytes": 5121353,
+   "scenes": [
+    {
+     "id": 33,
+     "file": "scenes/s33.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s33.jpg",
+     "bytes": 667782,
+     "sha256": "7ad800a930560302a4c8be625fbc8b84759cf65d391aac1573a6c2c9d7ab5e30",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 34,
+     "file": "scenes/s34.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s34.jpg",
+     "bytes": 572131,
+     "sha256": "7a476f7775d96875f08afabf22b562ffd308789f0b33a0bc56f22631e9caf0b5",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 35,
+     "file": "scenes/s35.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s35.jpg",
+     "bytes": 650328,
+     "sha256": "96732faf0d0bc502f944a364171449182707a230350c11457f410887a6d29c75",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 36,
+     "file": "scenes/s36.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s36.jpg",
+     "bytes": 563032,
+     "sha256": "556cc2d563fbd22b862d16c1f5716293b43a72f90daf469b12d6687e44e1a0ba",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 37,
+     "file": "scenes/s37.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s37.jpg",
+     "bytes": 713819,
+     "sha256": "99db27873f62d4987c67abd9c32620b90359f0a4d78a0e81833090fbe8dc4298",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 38,
+     "file": "scenes/s38.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s38.jpg",
+     "bytes": 568803,
+     "sha256": "d344739ed72122a1e5a4f0e48d8fcfb1a93662d77bde483d6bcae95b4fe356b8",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 39,
+     "file": "scenes/s39.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s39.jpg",
+     "bytes": 691766,
+     "sha256": "6b5e56be9c9dc2717196126ee69162d61077222eddf165c1afb5606838fd61e3",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 40,
+     "file": "scenes/s40.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s40.jpg",
+     "bytes": 693692,
+     "sha256": "5dd14038859f19dde414f5ee9309e3e379d258d3a4e0aa7438f3d2b7adda1523",
+     "width": 1080,
+     "height": 1920
+    }
+   ]
+  },
+  {
+   "chapter": 6,
+   "bytes": 5454935,
+   "scenes": [
+    {
+     "id": 41,
+     "file": "scenes/s41.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s41.jpg",
+     "bytes": 647421,
+     "sha256": "af4a3de65eaf0b39d3d281eaaf6e9b13d8318df2f53634f54d5740bb2d51ba63",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 42,
+     "file": "scenes/s42.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s42.jpg",
+     "bytes": 647421,
+     "sha256": "af4a3de65eaf0b39d3d281eaaf6e9b13d8318df2f53634f54d5740bb2d51ba63",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 43,
+     "file": "scenes/s43.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s43.jpg",
+     "bytes": 688490,
+     "sha256": "7f16fdac4f04701c24e1ffca8968612ef9d14fb82ad3f1f651371350074c90ac",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 44,
+     "file": "scenes/s44.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s44.jpg",
+     "bytes": 673842,
+     "sha256": "494501e19f2cb1ffb247d8b26e029011717a9f435342b3c5bce517578ad163d6",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 45,
+     "file": "scenes/s45.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s45.jpg",
+     "bytes": 691582,
+     "sha256": "5a45c544c47255f3fc84102954363f25d877e463b09af1c989a4f324d61b1afd",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 46,
+     "file": "scenes/s46.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s46.jpg",
+     "bytes": 691582,
+     "sha256": "5a45c544c47255f3fc84102954363f25d877e463b09af1c989a4f324d61b1afd",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 47,
+     "file": "scenes/s47.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s47.jpg",
+     "bytes": 723015,
+     "sha256": "cbd1eb055819537a92006c900d9479b736d23a6f54e90d129b7a05c5c02618c2",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "id": 48,
+     "file": "scenes/s48.jpg",
+     "url": "https://3datonement.github.io/peekat-assets/scenes/s48.jpg",
+     "bytes": 691582,
+     "sha256": "5a45c544c47255f3fc84102954363f25d877e463b09af1c989a4f324d61b1afd",
+     "width": 1080,
+     "height": 1920
+    }
+   ]
+  }
+ ]
+}
